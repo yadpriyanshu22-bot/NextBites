@@ -9,7 +9,7 @@ NextBites is a responsive recipe discovery website built with Next.js, React, an
 - Recipe preparation time and difficulty
 - Dynamic search result count
 - Empty state for unmatched searches
-- Responsive recipe grid
+- Responsive recipe grid.
 
 ## 🛠️ Tech Stack
 - Next.js
